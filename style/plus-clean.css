@@ -470,3 +470,10 @@ body{
         transform: translateX(25%);
     }
 }
+@media (min-width: 992px){
+    .reviews .container .main-title::after{
+        width: 230px;
+        left: 65%;
+        transform: translateX(70%);
+    }
+}
