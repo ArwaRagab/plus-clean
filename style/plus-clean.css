@@ -28,7 +28,7 @@ body{
     background-color: var(--dark-color);
 }
 .navbar .navbar-brand{
-    color: var(--green-color);
+    color: white;
     font-weight: bolder;
     font-size: 30px;
     margin-left: 7%;
@@ -37,6 +37,9 @@ body{
     color: var(--green-color);
 }
 .navbar .navbar-brand i{
+    color: white;
+}
+.navbar .navbar-brand:hover i,.navbar .navbar-brand:active i,.navbar .navbar-brand:focus i{
     color: var(--green-color);
 }
 .navbar .navbar-nav .nav-link{
