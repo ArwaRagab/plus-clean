@@ -254,14 +254,48 @@ body{
 }
 .footer .links ul li{
     list-style: none;
+    margin-bottom: 7px;
 }
 .footer .links ul li a{
     text-decoration: none;
     color: var(--section-color);
     font-weight: bold;
 }
-.footer .links ul li a:hover{
-    border-bottom: 2px solid #eff7fa;
+.footer .links ul .one:hover a::before {
+    content: "";
+    border-width: 7px;
+    border-style: solid;
+    border-color: transparent #f6f6f6 transparent transparent;
+    position: absolute;
+    left: 320px;
+    top: 6px;
+}
+.footer .links ul .two:hover a::before{
+    content: "";
+    border-width: 7px;
+    border-style: solid;
+    border-color: transparent #f6f6f6 transparent transparent;
+    position: absolute;
+    left: 320px;
+    top: 39px;   
+}
+.footer .links ul .three:hover a::before{
+    content: "";
+    border-width: 7px;
+    border-style: solid;
+    border-color: transparent #f6f6f6 transparent transparent;
+    position: absolute;
+    left: 320px;
+    top: 68px;  
+}
+.footer .links ul .four:hover a::before{
+    content: "";
+    border-width: 7px;
+    border-style: solid;
+    border-color: transparent #f6f6f6 transparent transparent;
+    position: absolute;
+    left: 320px;
+    top: 99px;  
 }
 .footer .icons a i{
     color: var(--section-color);
